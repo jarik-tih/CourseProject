@@ -1,0 +1,118 @@
+{
+  "source": "synthetic demo",
+  "vulnerabilities": [
+    {
+      "cve": {
+        "id": "CVE-2099-0001",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "  Old   synthetic description.  "
+          }
+        ],
+        "published": "2099-01-01T10:00:00.000",
+        "lastModified": "2099-01-01T13:00:00+02:00"
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2099-0002",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "  Availability notice for an example component.  "
+          }
+        ],
+        "published": "2099-01-01T10:00:00.000",
+        "lastModified": "2099-01-02T10:00:00.000Z"
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2099-0001",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Latest synthetic advisory. Entry 1 describes how the example vendor communicates availability of a maintenance update. Entry 2 describes how the example vendor communicates availability of a maintenance update. Entry 3 describes how the example vendor communicates availability of a maintenance update. Entry 4 describes how the example vendor communicates availability of a maintenance update. Entry 5 describes how the example vendor communicates availability of a maintenance update. Entry 6 describes how the example vendor communicates availability of a maintenance update. Entry 7 describes how the example vendor communicates availability of a maintenance update. Entry 8 describes how the example vendor communicates availability of a maintenance update. Entry 9 describes how the example vendor communicates availability of a maintenance update. Entry 10 describes how the example vendor communicates availability of a maintenance update. Entry 11 describes how the example vendor communicates availability of a maintenance update. Entry 12 describes how the example vendor communicates availability of a maintenance update. Entry 13 describes how the example vendor communicates availability of a maintenance update. Entry 14 describes how the example vendor communicates availability of a maintenance update. Entry 15 describes how the example vendor communicates availability of a maintenance update. Entry 16 describes how the example vendor communicates availability of a maintenance update. Entry 17 describes how the example vendor communicates availability of a maintenance update. Entry 18 describes how the example vendor communicates availability of a maintenance update."
+          }
+        ],
+        "published": "2099-01-01T10:00:00.000",
+        "lastModified": "2099-01-02T10:00:00.000+00:00",
+        "vulnStatus": "Analyzed",
+        "weaknesses": [
+          {
+            "description": [
+              {
+                "lang": "en",
+                "value": "CWE-20"
+              },
+              {
+                "lang": "en",
+                "value": "NVD-CWE-noinfo"
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "source": "vendor@example.invalid",
+              "type": "Primary",
+              "cvssData": {
+                "version": "3.1",
+                "baseScore": 5.3,
+                "baseSeverity": "MEDIUM"
+              }
+            }
+          ]
+        },
+        "configurations": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:example:course_component:*:*:*:*:*:*:*:*",
+                    "versionEndExcluding": "2.0"
+                  },
+                  {
+                    "vulnerable": false,
+                    "criteria": "cpe:2.3:o:example:example_os:*:*:*:*:*:*:*:*"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "url": "https://example.invalid/advisories/1"
+          },
+          {
+            "url": "https://example.invalid/advisories/1"
+          }
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2099-0003",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "  \u0000 "
+          }
+        ],
+        "published": "2099-01-01T10:00:00.000",
+        "lastModified": "2099-01-02T12:00:00.000Z"
+      }
+    },
+    {
+      "cve": {
+        "id": "bad-id"
+      }
+    }
+  ]
+}
